@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Elite Fitness</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<!-- 🔥 HEADER -->
+<header>
+  <div class="logo">ELITE FITNESS</div>
+
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+<nav class="nav-links">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="plans.html">Plans</a>
+  <a href="trainers.html">Trainers</a>
+  <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<!-- 🔥 HERO -->
+<section class="hero">
+
+  <div class="slides">
+
+    <div class="slide active">
+      <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438">
+      <h1>Burn. Build. Believe.</h1>
+    </div>
+
+    <div class="slide">
+      <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48">
+      <h1>No Pain. No Gain.</h1>
+    </div>
+
+    <div class="slide">
+      <img src="https://images.unsplash.com/photo-1558611848-73f7eb4001a1">
+      <h1>Train Like A Beast</h1>
+    </div>
+
+    <div class="slide">
+      <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b">
+      <h1>Transform Your Body</h1>
+    </div>
+
+  </div>
+
+  <button class="prev">&#10094;</button>
+  <button class="next">&#10095;</button>
+
+</section>
+
+<!-- 🔥 ABOUT -->
+<section class="about-section">
+  <div class="about-text">
+    <h1>
+      Empower Your<br>
+      Fitness Journey<br>
+      with Cutting-Edge<br>
+      Facilities and<br>
+      Expert Trainers
+    </h1>
+
+    <a href="about.html" class="know-more">Know more →</a>
+  </div>
+
+  <div class="about-image">
+    <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b">
+  </div>
+</section>
+
+<!-- 🔥 PREMIUM -->
+<section class="about-premium">
+
+  <div class="about-images">
+    <img src="https://images.unsplash.com/photo-1599058917765-a780eda07a3e" class="img1">
+    <img src="https://images.unsplash.com/photo-1579758629938-03607ccdbaba" class="img2">
+  </div>
+
+  <div class="about-content">
+    <p class="small-title">ABOUT US</p>
+
+    <h1>
+      Discover the <br>
+      Elite Fitness <br>
+      Difference
+    </h1>
+
+    <p class="desc">
+      At Elite Fitness, we’re more than just a gym — we’re a community 
+      dedicated to helping you achieve your fitness goals.
+    </p>
+
+    <a href="about.html" class="read-btn">Read More</a>
+  </div>
+
+</section>
+<section class="gym-tabs">
+
+  <!-- LEFT SIDE -->
+  <div class="tabs-left">
+
+    <div class="tab active" onclick="changeTab(0)">
+      <h3>Strength Training</h3>
+    </div>
+
+    <div class="tab" onclick="changeTab(1)">
+      <h3>Cardio Fitness</h3>
+    </div>
+
+    <div class="tab" onclick="changeTab(2)">
+      <h3>Personal Coaching</h3>
+    </div>
+
+  </div>
+
+  <!-- RIGHT SIDE -->
+  <div class="tabs-right">
+
+    <img id="tabImage" src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438">
+
+    <h1 id="tabTitle">Build Your Strength</h1>
+
+    <p id="tabDesc">
+      Train with the best equipment and build a powerful body with our strength programs.
+    </p>
+
+  </div>
+
+</section>
+<section class="power-section">
+
+  <!-- LEFT TEXT -->
+  <div class="power-text">
+    <p class="small">I AM ELITE FITNESS</p>
+    <h1>Embrace the Challenge</h1>
+  </div>
+
+  
+</section>
+<section class="cta-red">
+
+  <p class="small">CROSSFIT GYM</p>
+
+  <h1>
+    Join Elite Fitness — 
+    <span id="typing-text"></span>
+  </h1>
+
+ <a href="https://wa.me/917022004422?text=Hi%20I%20want%20to%20join%20Elite%20Fitness" target="_blank" class="cta-btn">
+  Join Now!
+</a>
+</section>
+<!-- 🔥 FOOTER -->
+<footer class="footer">
+
+  <div class="footer-container">
+
+    <div class="footer-left">
+      <h1>Join our active community</h1>
+    </div>
+
+    <div class="footer-col">
+      <h3>Address</h3>
+      <p>Bengaluru, India</p>
+
+      <div class="socials">
+        <a href="#">F</a>
+        <a href="#">I</a>
+        <a href="#">X</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h3>Say Hello</h3>
+      <p>info@elitefitness.in</p>
+      <h2 class="phone">7022004422</h2>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Elite Fitness</p>
+    <div class="scroll-top" onclick="scrollToTop()">↑</div>
+  </div>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

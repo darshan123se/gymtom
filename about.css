@@ -1,0 +1,114 @@
+/* HERO */
+.about-hero {
+  height: 100vh;
+  background: url('https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b') center/cover no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+}
+
+.hero-text {
+  position: relative;
+}
+
+.hero-text h1 {
+  font-size: 60px;
+}
+
+.hero-text p {
+  color: #ccc;
+  margin-top: 10px;
+}
+
+/* INTRO */
+.about-intro {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.about-intro h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+/* GRID */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  padding: 100px 60px;
+  align-items: center;
+}
+
+.about-grid.reverse {
+  direction: rtl;
+}
+
+.about-grid.reverse .about-text {
+  direction: ltr;
+}
+
+.about-img img {
+  width: 100%;
+  border-radius: 10px;
+  transition: 0.5s;
+}
+
+.about-img img:hover {
+  transform: scale(1.05);
+}
+
+/* TEXT */
+.about-text h2 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+/* STATS */
+.about-stats {
+  display: flex;
+  justify-content: space-around;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.about-stats h1 {
+  color: red;
+  font-size: 40px;
+}
+
+/* CTA */
+.about-cta {
+  background: red;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.cta-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 15px 30px;
+  background: #000;
+  color: #fff;
+  text-decoration: none;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  .about-grid {
+    grid-template-columns: 1fr;
+    padding: 60px 20px;
+  }
+
+  .hero-text h1 {
+    font-size: 32px;
+  }
+}
